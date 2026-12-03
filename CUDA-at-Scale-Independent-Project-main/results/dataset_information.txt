@@ -1,0 +1,5 @@
+Dataset: Scikit-learn Handwritten Digits
+Selected images: 1000
+Original resolution: 8 x 8
+Processing resolution: 32 x 32
+Format: RGB PNG
