@@ -1,3 +1,8 @@
+/**
+ * @file cpu_processing.cpp
+ * @brief Sequential CPU reference implementation for pixel-by-pixel GPU verification.
+ * @author Sibhiraaj R (sibhiraaj2108)
+ */
 #include "cpu_processing.h"
 #include <algorithm>
 #include <cstdlib>

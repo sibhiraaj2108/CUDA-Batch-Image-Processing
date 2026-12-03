@@ -1,13 +1,9 @@
-# Project customization summary
+# Project Customization Notes
 
-This project is a CUDA batch image-processing capstone with a fifth enhancement stage added to the core pipeline.
+This capstone implementation extends the core CUDA batch image-processing pipeline with a fifth enhancement stage and full end-to-end automation:
 
-- Added a 3×3 cross-shaped image sharpening CUDA kernel.
-- Added a matching sequential CPU reference operation.
-- Added the `output/sharpened/` output directory.
-- Extended independent NumPy validation to verify sharpened images.
-- Updated the output expectation to five processed images per input image.
-- Added a reproducible 1,000-image Handwritten Digits input set and a dataset regeneration script.
-- Added execution, validation, benchmark, presentation, and submission documentation.
-
-The archive intentionally does not contain fabricated CUDA performance measurements. Generate the actual logs and timing reports on the NVIDIA GPU used for your submission.
+- **Fifth Kernel (`sharpen`):** Added a 3×3 cross-shaped sharpening CUDA kernel and its matching sequential CPU reference function.
+- **Expanded Output:** Each input image now produces five grayscale outputs, including `output/sharpened/`.
+- **Independent Verification:** Extended `tests/validate_output.py` to validate sharpened outputs against a NumPy reference.
+- **Reproducible Dataset:** Included `scripts/download_dataset.py` and 1,000 deterministic 32×32 RGB PNGs in `dataset/images/`.
+- **Automation & Benchmarking:** Added `run.sh`, `scripts/benchmark.py`, and `scripts/visualize_results.py` to record real GPU timings and charts.

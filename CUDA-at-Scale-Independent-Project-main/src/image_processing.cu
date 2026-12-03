@@ -1,3 +1,8 @@
+/**
+ * @file image_processing.cu
+ * @brief CUDA kernels and device memory management for 5-stage batch image processing.
+ * @author Sibhiraaj R (sibhiraaj2108)
+ */
 #include "image_processing.h"
 #include <cuda_runtime.h>
 #include <chrono>

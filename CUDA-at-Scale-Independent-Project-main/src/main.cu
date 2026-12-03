@@ -1,3 +1,8 @@
+/**
+ * @file main.cu
+ * @brief CLI entry point, batch loader, CPU/GPU timing, and output verification.
+ * @author Sibhiraaj R (sibhiraaj2108)
+ */
 #include "image_processing.h"
 #include "cpu_processing.h"
 #include <opencv2/opencv.hpp>

@@ -1,3 +1,7 @@
+"""Independent NumPy-based validation suite for all five CUDA output stages.
+
+Author: Sibhiraaj R (sibhiraaj2108)
+"""
 from pathlib import Path
 
 import numpy as np
